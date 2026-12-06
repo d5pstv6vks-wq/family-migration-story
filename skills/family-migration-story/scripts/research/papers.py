@@ -1,8 +1,8 @@
 # Search academic literature (journal articles, theses, book chapters) about a place and period.
-# OpenAlex indexes most DOI-registered work, including much of DergiPark (Turkish journals);
+# OpenAlex indexes most DOI-registered work, including African and Caribbean journals with DOIs;
 # Crossref catches what OpenAlex misses. Both are free and need no key.
 #
-# usage: python3 -I papers.py "Urla mübadele" ["Kavala tobacco 1910" ...] [--n 8] [--from 1990] [--oa]
+# usage: python3 -I papers.py "Manchester parish Jamaica coffee" ["Kumasi cocoa 1920" ...] [--n 8] [--from 1990] [--oa]
 #   --oa   only results with an open-access full text
 #
 # Query with place + topic + period words, never with a family member's name.

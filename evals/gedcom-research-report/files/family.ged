@@ -1,78 +1,81 @@
 0 HEAD
-1 SOUR MyHeritage
+1 SOUR Ancestry
 1 GEDC
 2 VERS 5.5.1
 1 CHAR UTF-8
 0 @I1@ INDI
-1 NAME Elif /Demir/
-2 GIVN Elif
-2 SURN Demir
+1 NAME Chloe /Baptiste/
+2 GIVN Chloe
+2 SURN Baptiste
 1 SEX F
 1 BIRT
-2 DATE 14 MAR 1994
-2 PLAC Bursa, Turkey
+2 DATE 14 MAR 1995
+2 PLAC Croydon, England
 1 FAMC @F1@
 0 @I2@ INDI
-1 NAME Kemal /Demir/
+1 NAME Andre /Baptiste/
 1 SEX M
 1 BIRT
-2 DATE 1962
-2 PLAC Bursa, Turkey
+2 DATE 1963
+2 PLAC San Fernando, Trinidad
+1 RESI
+2 PLAC Croydon, England
+2 DATE 1968
 1 FAMC @F2@
 1 FAMS @F1@
 0 @I3@ INDI
-1 NAME Sevim /Demir/
+1 NAME Ngozi /Baptiste/
 1 SEX F
 1 BIRT
-2 DATE ABT 1966
-2 PLAC Kayseri, Turkey
+2 DATE ABT 1967
+2 PLAC Enugu, Nigeria
 1 FAMC @F3@
 1 FAMS @F1@
 0 @I4@ INDI
-1 NAME Rıza /Demir/
+1 NAME Clement /Baptiste/
 1 SEX M
 1 BIRT
-2 DATE 1928
-2 PLAC Kırcaali, Bulgaria
+2 DATE 1934
+2 PLAC Couva, Trinidad
 1 DEAT
-2 DATE 2001
-2 PLAC Bursa, Turkey
+2 DATE 2010
+2 PLAC Croydon, England
 1 RESI
-2 PLAC Bursa, Turkey
-2 DATE 1951
-1 NOTE Came to Turkey with the 1950-51 emigration from Bulgaria, family says by train via Edirne.
+2 PLAC Croydon, England
+2 DATE 1966
+1 NOTE Family says he came by ship to Southampton in 1966 and worked on the buses.
 1 FAMS @F2@
 0 @I5@ INDI
-1 NAME Hatice /Demir/
+1 NAME Marguerite /Baptiste/
 1 SEX F
 1 BIRT
-2 DATE 1932
-2 PLAC Kırcaali, Bulgaria
+2 DATE 1938
+2 PLAC Couva, Trinidad
 1 DEAT
-2 DATE 2012
+2 DATE 2015
 1 FAMS @F2@
 0 @I6@ INDI
-1 NAME Osman /Kaya/
+1 NAME Emeka /Okafor/
 1 SEX M
 1 BIRT
-2 DATE 1935
-2 PLAC Talas, Kayseri, Turkey
+2 DATE 1938
+2 PLAC Onitsha, Nigeria
 1 DEAT
 1 FAMS @F3@
 0 @I7@ INDI
-1 NAME Nuriye /Kaya/
+1 NAME Adaeze /Okafor/
 1 SEX F
 1 BIRT
-2 DATE BET 1938 AND 1940
-2 PLAC Talas, Kayseri, Turkey
+2 DATE BET 1940 AND 1942
+2 PLAC Onitsha, Nigeria
 1 FAMS @F3@
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
 1 CHIL @I1@
 1 MARR
-2 DATE 1990
-2 PLAC Bursa, Turkey
+2 DATE 1991
+2 PLAC Croydon, England
 0 @F2@ FAM
 1 HUSB @I4@
 1 WIFE @I5@

@@ -1,8 +1,10 @@
 # Listen to every narrated line with a local speech recogniser and flag lines whose transcript drifts
 # from the script (swallowed words, wrong stress on a name, a garbled date).
 #
-# usage: ~/.cache/family-migration-story/venv/bin/python -I asr_check.py <project-dir> [--lang tr] [--model small] [--min 0.86]
-# Flagged lines: regenerate them with another seed (scripts/seeds.json) via `node scripts/gen-vo.mjs --only id-n`.
+# usage (Windows): %USERPROFILE%\.cache\family-migration-story\venv\Scripts\python.exe -I asr_check.py <project-dir> [--lang en] [--model small] [--min 0.86]
+# usage (macOS/Linux): ~/.cache/family-migration-story/venv/bin/python -I asr_check.py <project-dir> [--lang en]
+# Flagged lines: respell the hard word phonetically in story.json (keep the real spelling in facts and captions),
+# or change the --speed, then run `node scripts/gen-vo.mjs --only id-n`.
 import difflib, json, os, re, subprocess, sys
 
 import numpy as np
@@ -10,18 +12,15 @@ from faster_whisper import WhisperModel
 
 a = sys.argv[1:]
 opt = lambda k, d: a[a.index(k) + 1] if k in a else d
-proj, lang, model, thr = a[0], opt("--lang", "tr"), opt("--model", "small"), float(opt("--min", "0.86"))
+proj, lang, model, thr = a[0], opt("--lang", "en"), opt("--model", "small"), float(opt("--min", "0.86"))
 
 # Numbers are written as digits in the script but spoken as words: drop both sides' numbers before comparing.
 NUMW = {
-    "tr": "sıfır bir iki üç dört beş altı yedi sekiz dokuz on yirmi otuz kırk elli altmış yetmiş seksen doksan yüz bin milyon",
     "en": "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million",
 }.get(lang, "").split()
 
 
 def norm(s):
-    if lang == "tr":
-        s = s.replace("I", "ı").replace("İ", "i")
     s = s.lower().replace("'", "").replace("’", "")
     s = re.sub(r"[^\w\s]", " ", s)
     out = []

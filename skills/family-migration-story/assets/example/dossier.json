@@ -1,104 +1,126 @@
 {
- "title": "Selanik'ten Of'a: bir ailenin yüz yılı (örnek)",
- "lang": "tr",
- "summary": "Kurgusal bir aile üzerinde becerinin çıktısını gösteren örnek. Kişiler uydurmadır; yerlerle ilgili tarih bilgileri gerçektir ve kaynaklıdır.",
+ "title": "From Mandeville and Kumasi to London: a century of the Example family",
+ "lang": "en",
+ "summary": "The father's line comes from the coffee hills of Manchester parish, Jamaica, and reached Brixton in the Windrush years; the mother's line comes from Kumasi, the old Asante capital, and reached London in the 1970s. The research confirms the context of both journeys; the ships, dates and reasons the family remembers are still family tradition.",
  "places": {
-  "selanik": {
-   "name": "Selanik",
-   "qid": "Q17151",
+  "mandeville": {
+   "name": "Mandeville",
    "names": {
-    "el": "Θεσσαλονίκη",
-    "en": "Thessaloniki",
-    "bg": "Солун"
+    "en": "Mandeville",
+    "jam": "Mandivl"
    },
    "raw": [
-    "Selanik"
+    "Mandeville, Jamaica"
    ],
    "c": [
-    22.9356,
-    40.6403
+    -77.505,
+    18.042
    ],
-   "then": "Selanik vilayetinin merkezi, Osmanlı İmparatorluğu (1912'ye kadar)",
-   "now": "Thessaloniki, Yunanistan",
+   "then": "Chief town of Manchester parish, British colony of Jamaica",
+   "now": "Mandeville, Jamaica",
    "people": [
     "pFFF",
-    "pFFM"
+    "pFFM",
+    "pFF"
    ],
-   "summary": "Yüzyıl başında Osmanlı'nın en hareketli limanlarından biri; Yahudi, Müslüman, Rum ve Bulgar toplulukların birlikte yaşadığı bir kent."
+   "summary": "A cool upland town in the centre of Jamaica, founded in 1816 for the new parish of Manchester, a parish of coffee farms rather than sugar estates. From 1952 bauxite and alumina changed it."
   },
-  "izmir": {
-   "name": "İzmir",
-   "qid": "Q35997",
+  "kingston": {
+   "name": "Kingston",
    "names": {
-    "en": "Izmir",
-    "el": "Σμύρνη"
+    "en": "Kingston"
    },
    "raw": [
-    "İzmir"
+    "Kingston, Jamaica"
    ],
    "c": [
-    27.1384,
-    38.4127
+    -76.793,
+    17.997
    ],
-   "then": "Mübadil ailelerin yerleştirildiği şehirlerden biri (1924)",
-   "now": "İzmir, Türkiye",
+   "then": "Capital of the colony of Jamaica (from 1872)",
+   "now": "Kingston, Jamaica",
    "people": [
-    "pFF",
-    "pFM",
-    "pF"
-   ]
+    "pFM"
+   ],
+   "summary": "The colony's capital and main port, largely rebuilt after the 1907 earthquake; the place most emigrants sailed from in the 1950s."
   },
-  "of": {
-   "name": "Of",
-   "qid": "Q988069",
+  "kumasi": {
+   "name": "Kumasi",
    "names": {
-    "en": "Of"
+    "en": "Kumasi",
+    "ak": "Kumase",
+    "old": "Coomassie"
    },
    "raw": [
-    "Of"
+    "Kumasi"
    ],
    "c": [
-    40.2644,
-    40.945
+    -1.624,
+    6.688
    ],
-   "then": "Trabzon vilayetine bağlı kaza",
-   "now": "Trabzon'un ilçesi, Türkiye",
+   "then": "Capital of Asante; from 1902 part of the British Gold Coast",
+   "now": "Kumasi, Ashanti Region, Ghana",
    "people": [
     "pMF",
     "pMM",
     "pM"
-   ]
+   ],
+   "summary": "The old capital of the Asante kingdom, taken into the Gold Coast colony in 1902, then a trading and cocoa town known as the Garden City of West Africa."
   },
-  "kadikoy": {
-   "name": "Kadıköy",
-   "qid": "Q932886",
+  "brixton": {
+   "name": "Brixton",
    "names": {
-    "en": "Kadıköy"
+    "en": "Brixton"
    },
    "raw": [
-    "Kadıköy"
+    "Brixton, London",
+    "Lambeth, London"
    ],
    "c": [
-    29.0367,
-    40.9869
+    -0.114,
+    51.462
    ],
-   "then": "İstanbul",
-   "now": "İstanbul'un ilçesi",
+   "then": "District of the Metropolitan Borough of Lambeth, London",
+   "now": "Brixton, London Borough of Lambeth",
+   "people": [
+    "pFF",
+    "pFM",
+    "pF",
+    "pM"
+   ],
+   "summary": "South London district where many Caribbean arrivals settled from 1948, because the labour exchange nearest the Clapham shelter was on Coldharbour Lane."
+  },
+  "lewisham": {
+   "name": "Lewisham",
+   "names": {
+    "en": "Lewisham"
+   },
+   "raw": [
+    "Lewisham, London"
+   ],
+   "c": [
+    -0.014,
+    51.452
+   ],
+   "then": "London Borough of Lewisham",
+   "now": "London Borough of Lewisham",
    "people": [
     "p0"
-   ]
+   ],
+   "summary": "South-east London borough, birthplace of the youngest generation."
   }
  },
  "claims": [
   {
    "id": "c1",
-   "place": "selanik",
-   "when": "1900",
-   "topic": "population",
-   "text": "Yüzyıl başında Selanik'in en kalabalık topluluğu Yahudilerdi; şehirde Müslümanlar, Rumlar ve Bulgarlar da yaşıyordu.",
+   "place": "mandeville",
+   "when": "1816",
+   "topic": "founding",
+   "text": "Mandeville was laid out in 1816 as the chief town of the new parish of Manchester and named after Viscount Mandeville, son of the governor.",
    "confidence": "documented",
    "sources": [
-    "s1"
+    "s1",
+    "s2"
    ],
    "people": [
     "pFFF"
@@ -106,148 +128,548 @@
   },
   {
    "id": "c2",
-   "place": "selanik",
-   "when": "1912-11-08",
-   "topic": "war",
-   "text": "Birinci Balkan Savaşı'nda Yunan ordusu 8 Kasım 1912'de Selanik'e girdi; şehir Osmanlı yönetiminden çıktı.",
-   "confidence": "documented",
+   "place": "mandeville",
+   "when": "1834",
+   "topic": "economy",
+   "text": "Manchester had no sugar estates; before emancipation, the enslaved people of the parish worked on coffee plantations.",
+   "confidence": "probable",
    "sources": [
-    "s1"
+    "s2"
+   ],
+   "people": [
+    "pFFF"
    ]
   },
   {
    "id": "c3",
-   "place": "selanik",
-   "when": "1917-08-18",
-   "topic": "disaster",
-   "text": "18 Ağustos 1917'de çıkan büyük yangın şehrin tarihî merkezinin büyük bölümünü yaktı.",
+   "place": "mandeville",
+   "when": "1838-08-01",
+   "topic": "law",
+   "text": "Slavery in British colonies was abolished from 1 August 1834; the apprenticeship that followed ended on 1 August 1838.",
    "confidence": "documented",
    "sources": [
-    "s1",
-    "s5"
-   ]
+    "s15"
+   ],
+   "people": []
   },
   {
    "id": "c4",
-   "place": "selanik",
-   "when": "1923-01-30",
-   "topic": "migration",
-   "text": "Lozan'da imzalanan sözleşmeyle Yunanistan'daki Müslümanlar ile Türkiye'deki Rumlar zorunlu mübadeleye tabi tutuldu; mübadele bir plana göre yürütüldü.",
+   "place": "mandeville",
+   "when": "1952",
+   "topic": "economy",
+   "text": "An alumina plant near Mandeville began production about the end of 1952, the first in the Caribbean; by 1957 Jamaica was the world's leading bauxite producer.",
    "confidence": "documented",
    "sources": [
-    "s2",
-    "s3"
+    "s3",
+    "s4"
+   ],
+   "people": [
+    "pFF"
    ]
   },
   {
    "id": "c5",
-   "place": "izmir",
-   "when": "1924",
-   "topic": "migration",
-   "text": "Ailede anlatılana göre Ali ile Emine 1924'te tek bir sandıkla vapura binip İzmir'e geldi.",
-   "confidence": "tradition",
+   "place": "kingston",
+   "when": "1907-01-14",
+   "topic": "disaster",
+   "text": "An earthquake on 14 January 1907 and the fire after it destroyed much of Kingston.",
+   "confidence": "documented",
    "sources": [
-    "s6"
+    "s11"
    ],
    "people": [
-    "pFFF",
-    "pFFM"
+    "pFFF"
    ]
   },
   {
    "id": "c6",
-   "place": "izmir",
-   "when": "1934-06-21",
-   "topic": "law",
-   "text": "21 Haziran 1934 tarihli Soyadı Kanunu ile herkes bir soyadı almak zorunda oldu.",
+   "place": "kingston",
+   "when": "1938-05-02",
+   "topic": "unrest",
+   "text": "In May 1938 a strike at the Frome sugar estate in Westmoreland turned violent and unrest spread to Kingston; it led to new trade unions and political parties.",
    "confidence": "documented",
    "sources": [
-    "s4"
+    "s5",
+    "s6"
+   ],
+   "people": [
+    "pFF"
    ]
+  },
+  {
+   "id": "c7",
+   "place": "brixton",
+   "when": "1948-06-22",
+   "topic": "migration",
+   "text": "HMT Empire Windrush arrived at Tilbury on 22 June 1948. 236 passengers with nowhere to go were housed in the deep shelter at Clapham South.",
+   "confidence": "documented",
+   "sources": [
+    "s7",
+    "s8",
+    "s9"
+   ],
+   "people": []
+  },
+  {
+   "id": "c8",
+   "place": "brixton",
+   "when": "1948",
+   "topic": "migration",
+   "text": "The labour exchange nearest the Clapham shelter was on Coldharbour Lane, Brixton, which is one reason many Caribbean arrivals settled there.",
+   "confidence": "documented",
+   "sources": [
+    "s9",
+    "s23"
+   ],
+   "people": [
+    "pFF"
+   ]
+  },
+  {
+   "id": "c9",
+   "place": "brixton",
+   "when": "1955",
+   "topic": "migration",
+   "text": "The family says Winston sailed to Southampton in 1955 with one suitcase and his Bible. The Windrush was only one of many ships on this route; his ship is unknown.",
+   "confidence": "tradition",
+   "sources": [
+    "s26",
+    "s10"
+   ],
+   "people": [
+    "pFF"
+   ]
+  },
+  {
+   "id": "c10",
+   "place": "kumasi",
+   "when": "1874",
+   "topic": "war",
+   "text": "Kumasi, capital of the Asante kingdom since the late 17th century, was sacked by British forces in 1874.",
+   "confidence": "documented",
+   "sources": [
+    "s12",
+    "s14"
+   ],
+   "people": []
+  },
+  {
+   "id": "c11",
+   "place": "kumasi",
+   "when": "1902-01-01",
+   "topic": "law",
+   "text": "After the war of 1900, Asante was made part of the Gold Coast colony on 1 January 1902.",
+   "confidence": "documented",
+   "sources": [
+    "s13"
+   ],
+   "people": []
+  },
+  {
+   "id": "c12",
+   "place": "kumasi",
+   "when": "1911",
+   "topic": "economy",
+   "text": "By 1911 the Gold Coast was the world's largest cocoa exporter, and Asante was one of its main growing regions.",
+   "confidence": "probable",
+   "sources": [
+    "s24"
+   ],
+   "people": [
+    "pMF"
+   ]
+  },
+  {
+   "id": "c13",
+   "place": "kumasi",
+   "when": "1926",
+   "topic": "names",
+   "text": "In Akan tradition, Kwame is a name for a boy born on a Saturday, Akosua for a girl born on a Sunday and Abena for a girl born on a Tuesday.",
+   "confidence": "documented",
+   "sources": [
+    "s22"
+   ],
+   "people": [
+    "pMF",
+    "pMM",
+    "pM"
+   ]
+  },
+  {
+   "id": "c14",
+   "place": "kumasi",
+   "when": "1952",
+   "topic": "education",
+   "text": "The Kumasi College of Technology, now KNUST, was founded in 1952.",
+   "confidence": "documented",
+   "sources": [
+    "s19"
+   ],
+   "people": []
+  },
+  {
+   "id": "c15",
+   "place": "kumasi",
+   "when": "1950",
+   "topic": "place",
+   "text": "In the mid-20th century Kumasi was called the 'Garden City of West Africa'.",
+   "confidence": "probable",
+   "sources": [
+    "s12"
+   ],
+   "people": [
+    "pM"
+   ]
+  },
+  {
+   "id": "c16",
+   "place": "brixton",
+   "when": "1976",
+   "topic": "migration",
+   "text": "The family says Abena came to London in 1976 to train as a nurse.",
+   "confidence": "tradition",
+   "sources": [
+    "s26"
+   ],
+   "people": [
+    "pM"
+   ]
+  },
+  {
+   "id": "c17",
+   "place": "brixton",
+   "when": "2014",
+   "topic": "heritage",
+   "text": "The Black Cultural Archives opened its heritage centre on Windrush Square, Brixton, in 2014.",
+   "confidence": "documented",
+   "sources": [
+    "s21"
+   ],
+   "people": []
   }
  ],
  "world": [
   {
-   "date": "1912-11-08",
-   "scope": "region",
-   "text": "Yunan ordusu Selanik'e girdi",
-   "sources": [
-    "s1"
-   ]
-  },
-  {
-   "date": "1917-08-18",
-   "scope": "region",
-   "text": "Selanik'te büyük yangın",
-   "sources": [
-    "s5"
-   ]
-  },
-  {
-   "date": "1923-01-30",
+   "date": "1834-08-01",
    "scope": "country",
-   "text": "Lozan'da nüfus mübadelesi sözleşmesi",
+   "text": "Slavery abolished in British colonies; apprenticeship begins",
    "sources": [
-    "s2"
+    "s15"
    ]
   },
   {
-   "date": "1934-06-21",
+   "date": "1838-08-01",
    "scope": "country",
-   "text": "Soyadı Kanunu",
+   "text": "Apprenticeship ends; full freedom in Jamaica",
    "sources": [
-    "s4"
+    "s15"
+   ]
+  },
+  {
+   "date": "1874",
+   "scope": "region",
+   "text": "British forces sack Kumasi",
+   "sources": [
+    "s12"
+   ]
+  },
+  {
+   "date": "1902-01-01",
+   "scope": "region",
+   "text": "Asante annexed to the Gold Coast colony",
+   "sources": [
+    "s13"
+   ]
+  },
+  {
+   "date": "1907-01-14",
+   "scope": "country",
+   "text": "Kingston earthquake",
+   "sources": [
+    "s11"
+   ]
+  },
+  {
+   "date": "1938-05-02",
+   "scope": "country",
+   "text": "Frome estate strike; labour rebellion in Jamaica",
+   "sources": [
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "date": "1948-06-22",
+   "scope": "world",
+   "text": "Empire Windrush arrives at Tilbury",
+   "sources": [
+    "s9"
+   ]
+  },
+  {
+   "date": "1952",
+   "scope": "country",
+   "text": "First alumina produced near Mandeville",
+   "sources": [
+    "s3"
+   ]
+  },
+  {
+   "date": "1957-03-06",
+   "scope": "world",
+   "text": "Ghana becomes independent",
+   "sources": [
+    "s18"
+   ]
+  },
+  {
+   "date": "1962-07-01",
+   "scope": "country",
+   "text": "Commonwealth Immigrants Act in force in the UK",
+   "sources": [
+    "s16"
+   ]
+  },
+  {
+   "date": "1962-08-06",
+   "scope": "world",
+   "text": "Jamaica becomes independent",
+   "sources": [
+    "s17"
+   ]
+  },
+  {
+   "date": "1966-02-24",
+   "scope": "country",
+   "text": "Military coup in Ghana",
+   "sources": [
+    "s20"
+   ]
+  },
+  {
+   "date": "2014",
+   "scope": "region",
+   "text": "Black Cultural Archives open on Windrush Square, Brixton",
+   "sources": [
+    "s21"
    ]
   }
  ],
  "sources": {
   "s1": {
-   "kind": "book",
-   "author": "Mark Mazower",
-   "title": "Salonica, City of Ghosts: Christians, Muslims and Jews 1430-1950",
-   "where": "HarperCollins, London",
-   "year": "2004"
+   "kind": "web",
+   "title": "Mandeville, Jamaica",
+   "where": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mandeville,_Jamaica",
+   "accessed": "2026-12-06",
+   "note": "Laid out in 1816, named after Viscount Mandeville; elevation 628 m."
   },
   "s2": {
    "kind": "web",
-   "title": "Population exchange between Greece and Turkey",
+   "title": "Manchester Parish",
    "where": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Population_exchange_between_Greece_and_Turkey",
-   "accessed": "2026-11-26",
-   "note": "Orientation; the convention was signed at Lausanne on 30 January 1923."
+   "url": "https://en.wikipedia.org/wiki/Manchester_Parish",
+   "accessed": "2026-12-06",
+   "note": "Parish formed in 1814; no sugar estates, the enslaved worked on coffee plantations."
   },
   "s3": {
-   "kind": "paper",
-   "author": "Metin Kopar",
-   "title": "Erken Cumhuriyet Döneminde Demografik Restorasyon: Lozan Mübadilleri",
-   "where": "Kilis 7 Aralık Üniversitesi Sosyal Bilimler Dergisi",
-   "year": "2018",
-   "doi": "10.31834/kilissbd.452999",
-   "accessed": "2026-11-26",
-   "note": "Abstract: the exchange was carried out under a plan set by the convention and protocol; uses Republican Archive documents."
+   "kind": "book",
+   "author": "US Bureau of Mines",
+   "title": "Minerals Yearbook 1952: Bauxite",
+   "where": "US Government Printing Office, Washington",
+   "year": "1954",
+   "url": "https://search.library.wisc.edu/digital/AIJCIPOFHBEI7U8K",
+   "accessed": "2026-12-06",
+   "note": "The alumina plant near Mandeville began production about the end of 1952, the first in the Caribbean area."
   },
   "s4": {
-   "kind": "web",
-   "title": "Surname Law (Turkey)",
-   "where": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Surname_Law_(Turkey)",
-   "accessed": "2026-11-26"
+   "kind": "book",
+   "author": "US Bureau of Mines",
+   "title": "Minerals Yearbook 1957",
+   "where": "US Government Printing Office, Washington",
+   "year": "1959",
+   "url": "https://search.library.wisc.edu/digital/ADSDQJ3DSLC2UZ8L",
+   "accessed": "2026-12-06",
+   "note": "Jamaica became the world's leading bauxite producer in 1957."
   },
   "s5": {
-   "kind": "image",
-   "author": "Agence Rol",
-   "title": "Aftermath of the Thessaloniki Fire of 1917",
-   "where": "Wikimedia Commons (public domain)",
-   "year": "1917",
-   "url": "https://commons.wikimedia.org/wiki/File:Aftermath_of_the_Thessaloniki_Fire_of_1917.jpg"
+   "kind": "archive",
+   "title": "Telegram from the Governor of Jamaica to the Secretary of State for the Colonies, 2 May 1938",
+   "where": "UK National Archives, CO 137/826/9",
+   "year": "1938",
+   "url": "https://www.nationalarchives.gov.uk/education/resources/commonwealth-migration-since-1945/disturbance-tate-lyle-estate/",
+   "accessed": "2026-12-06",
+   "note": "Serious labour disturbances at the Frome estate, Westmoreland."
   },
   "s6": {
+   "kind": "book",
+   "author": "Colin A. Palmer",
+   "title": "Freedom's Children: The 1938 Labor Rebellion and the Birth of Modern Jamaica",
+   "where": "University of North Carolina Press, Chapel Hill",
+   "year": "2014"
+  },
+  "s7": {
+   "kind": "web",
+   "title": "The story of the Windrush ship",
+   "where": "Royal Museums Greenwich",
+   "url": "https://www.rmg.co.uk/stories/windrush-histories/story-of-windrush-ship",
+   "accessed": "2026-12-06",
+   "note": "Launched in Hamburg in 1930 as the Monte Rosa; renamed Empire Windrush."
+  },
+  "s8": {
+   "kind": "archive",
+   "title": "Assistance Board memorandum on arrangements for Windrush arrivals",
+   "where": "UK National Archives, AST 21/8",
+   "year": "1948",
+   "url": "https://www.nationalarchives.gov.uk/education/resources/commonwealth-migration-since-1945/categories-of-passengers/",
+   "accessed": "2026-12-06",
+   "note": "236 passengers with nowhere to go were housed in the Clapham deep shelter."
+  },
+  "s9": {
+   "kind": "web",
+   "title": "Arrival of SS Empire Windrush",
+   "where": "History Today",
+   "url": "https://www.historytoday.com/archive/months-past/arrival-ss-empire-windrush",
+   "accessed": "2026-12-06",
+   "note": "Arrival at Tilbury on 22 June 1948; the labour exchange nearest the Clapham shelter was in Coldharbour Lane, Brixton."
+  },
+  "s10": {
+   "kind": "web",
+   "title": "The ships of the Windrush generation",
+   "where": "Royal Museums Greenwich",
+   "url": "https://www.rmg.co.uk/stories/ocean/ships-windrush-generation",
+   "accessed": "2026-12-06",
+   "note": "The Empire Windrush was one of many ships that carried Caribbean passengers to the UK."
+  },
+  "s11": {
+   "kind": "web",
+   "title": "1907 Kingston earthquake",
+   "where": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1907_Kingston_earthquake",
+   "accessed": "2026-12-06",
+   "note": "14 January 1907; much of Kingston destroyed by the earthquake and the fire after it."
+  },
+  "s12": {
+   "kind": "web",
+   "title": "History of Kumasi",
+   "where": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_Kumasi",
+   "accessed": "2026-12-06",
+   "note": "Capital of Asante from the late 17th century; sacked by the British in 1874; called the 'Garden City of West Africa' in the mid-20th century."
+  },
+  "s13": {
+   "kind": "web",
+   "title": "Ashanti Empire",
+   "where": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ashanti_Empire",
+   "accessed": "2026-12-06",
+   "note": "After the war of 1900, Asante became part of the Gold Coast colony on 1 January 1902."
+  },
+  "s14": {
+   "kind": "book",
+   "author": "Ivor Wilks",
+   "title": "Asante in the Nineteenth Century: The Structure and Evolution of a Political Order",
+   "where": "Cambridge University Press, Cambridge",
+   "year": "1975"
+  },
+  "s15": {
+   "kind": "web",
+   "title": "Slavery Abolition Act 1833",
+   "where": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833",
+   "accessed": "2026-12-06",
+   "note": "In force 1 August 1834; apprenticeship ended on 1 August 1838."
+  },
+  "s16": {
+   "kind": "web",
+   "title": "Commonwealth Immigrants Act 1962",
+   "where": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Commonwealth_Immigrants_Act_1962",
+   "accessed": "2026-12-06",
+   "note": "Introduced controls on immigration from the Commonwealth; in force from 1 July 1962."
+  },
+  "s17": {
+   "kind": "web",
+   "title": "Jamaica Independence Act 1962",
+   "where": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jamaica_Independence_Act_1962",
+   "accessed": "2026-12-06",
+   "note": "Jamaica became independent on 6 August 1962."
+  },
+  "s18": {
+   "kind": "web",
+   "title": "Gold Coast (British colony)",
+   "where": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gold_Coast_(British_colony)",
+   "accessed": "2026-12-06",
+   "note": "Independent as Ghana on 6 March 1957."
+  },
+  "s19": {
+   "kind": "web",
+   "title": "Kwame Nkrumah University of Science and Technology",
+   "where": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kwame_Nkrumah_University_of_Science_and_Technology",
+   "accessed": "2026-12-06",
+   "note": "Founded in Kumasi in 1952 as the Kumasi College of Technology."
+  },
+  "s20": {
+   "kind": "web",
+   "title": "1966 Ghanaian coup d'état",
+   "where": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1966_Ghanaian_coup_d%27%C3%A9tat",
+   "accessed": "2026-12-06",
+   "note": "24 February 1966; Kwame Nkrumah's government overthrown."
+  },
+  "s21": {
+   "kind": "web",
+   "title": "Black Cultural Archives",
+   "where": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Black_Cultural_Archives",
+   "accessed": "2026-12-06",
+   "note": "Opened its heritage centre on Windrush Square, Brixton, in 2014."
+  },
+  "s22": {
+   "kind": "web",
+   "title": "Akan names",
+   "where": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Akan_names",
+   "accessed": "2026-12-06",
+   "note": "Day names: Kwame (male, Saturday), Akosua (female, Sunday), Abena (female, Tuesday)."
+  },
+  "s23": {
+   "kind": "book",
+   "author": "Mike Phillips and Trevor Phillips",
+   "title": "Windrush: The Irresistible Rise of Multi-Racial Britain",
+   "where": "HarperCollins, London",
+   "year": "1998"
+  },
+  "s24": {
+   "kind": "web",
+   "title": "Cocoa production in Ghana",
+   "where": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cocoa_production_in_Ghana",
+   "accessed": "2026-12-06",
+   "note": "By 1911 the Gold Coast was the world's largest cocoa exporter; Ashanti was a main growing region."
+  },
+  "s25": {
+   "kind": "web",
+   "title": "Kingston, Jamaica",
+   "where": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kingston,_Jamaica",
+   "accessed": "2026-12-06",
+   "note": "Capital of Jamaica since 1872."
+  },
+  "s26": {
    "kind": "oral",
-   "title": "Aile anlatısı (örnek)",
-   "where": "familytree.json oral_history"
+   "title": "Family memory (example)",
+   "where": "Told by the family",
+   "year": "2026",
+   "note": "Fictional example: Winston's suitcase and Bible; Abena's nurse training."
   }
  },
  "open_questions": [
-  "Hangi vapur? 1924 yolcu listeleri çevrimiçi değil; Lozan Mübadilleri Vakfı'nın yerleşim kayıtları ipucu verebilir."
+  "Which ship did Winston sail on in 1955? The inbound passenger lists (UK National Archives, BT 26) are searchable by name only; ask the family before searching.",
+  "Did Joseph and Clarice farm coffee or citrus, or work for an estate? Parish records and the Jamaica Archives may show land holdings.",
+  "Which nurse training school did Abena attend? NHS and hospital records are held locally; ask the family first."
  ]
 }

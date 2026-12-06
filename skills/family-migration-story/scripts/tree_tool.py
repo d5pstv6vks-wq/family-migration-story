@@ -92,7 +92,8 @@ def summary(t, P):
         for pid in sorted((k for k, v in gen.items() if v == g), key=lambda k: year(P[k]["birth"].get("date")) or 0):
             p = P[pid]
             reg = p.get("registry") or {}
-            regs = "/".join(x for x in (reg.get("province"), reg.get("district"), reg.get("locality")) if x)
+            reg = {"locality": reg} if isinstance(reg, str) else reg
+            regs = "/".join(x for x in (p.get("hometown"), reg.get("province"), reg.get("district"), reg.get("locality")) if x)
             d = p.get("death") or {}
             print(f"  {pid:10s} {p.get('sex') or '?'} {p['birth'].get('date') or '?':>10s} {p['birth'].get('place') or '?':22s}"
                   f" d.{d.get('date') or ('alive' if p.get('living') else '?'):10s} reg: {regs}  [{name(p)}]")
@@ -139,7 +140,14 @@ def targets(t, P, out):
             tg[k]["years"].append(by)
             tg[k]["roles"].add("birthplace")
             tg[k]["people"].add(p["id"])
+        if p.get("hometown"):
+            k = p["hometown"]
+            tg[k]["years"].append(by)
+            tg[k]["roles"].add("hometown (where the family says it comes from)")
+            tg[k]["people"].add(p["id"])
         reg = p.get("registry") or {}
+        if isinstance(reg, str):
+            reg = {"locality": reg}
         loc = ", ".join(x for x in (reg.get("locality"), reg.get("district"), reg.get("province")) if x)
         if loc:
             tg[loc]["years"].append(by)

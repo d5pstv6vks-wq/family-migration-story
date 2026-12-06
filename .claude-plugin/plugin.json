@@ -1,10 +1,22 @@
 {
   "name": "family-migration-story",
   "version": "1.0.0",
-  "description": "Soy ağacından (e-Devlet PDF, GEDCOM ya da elle yazılmış liste) kaynaklı bir aile tarihi araştırması, HTML rapor ve Türkçe seslendirmeli, animasyonlu harita videosu üretir.",
-  "author": { "name": "Fatih Kadir Akın", "url": "https://github.com/f" },
-  "homepage": "https://github.com/f/family-migration-story",
-  "repository": "https://github.com/f/family-migration-story",
+  "description": "Researches a family tree with sources (strong on Caribbean and African roots), writes a cited HTML report and makes a narrated, animated migration map video with a local English voice. Works on Windows, macOS and Linux.",
+  "author": {
+    "name": "Fatih Kadir Akın (original); English edition by d5pstv6vks-wq",
+    "url": "https://github.com/d5pstv6vks-wq"
+  },
+  "homepage": "https://github.com/d5pstv6vks-wq/family-migration-story",
+  "repository": "https://github.com/d5pstv6vks-wq/family-migration-story",
   "license": "MIT",
-  "keywords": ["soyağacı", "genealogy", "family-history", "e-devlet", "gedcom", "mübadele", "remotion", "turkish-tts"]
+  "keywords": [
+    "genealogy",
+    "family-history",
+    "gedcom",
+    "caribbean",
+    "africa",
+    "windrush",
+    "remotion",
+    "kokoro-tts"
+  ]
 }

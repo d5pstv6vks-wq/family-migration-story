@@ -6,36 +6,37 @@ All files are UTF-8 JSON. Coordinates are always `[longitude, latitude]`.
 
 ## 1. familytree.json (the required input)
 
-Produced by `import_edevlet.py` (Turkish e-Devlet PDF) or `import_gedcom.py` (any genealogy app), or written by hand from whatever the user gives (a spreadsheet, a photo of a handwritten tree, a chat message).
+Produced by `import_gedcom.py` (a GEDCOM export from Ancestry, MyHeritage, FamilySearch, Findmypast or another genealogy app), or written by hand from whatever the user gives (a spreadsheet, a photo of a handwritten tree, a chat message).
 
 ```json
 {
   "subject": "p0",
-  "source": {"type": "GEDCOM | e-Devlet Alt-Üst Soy Belgesi | user notes", "file": "tree.ged", "imported": "2026-11-26"},
+  "source": {"type": "GEDCOM | user notes", "file": "tree.ged", "imported": "2026-11-26"},
   "people": [
     {
       "id": "p0",
-      "given": "Deniz", "surname": "Örnek", "sex": "F",
-      "relation": "Kendisi",
-      "birth": {"date": "1992-04-11", "place": "Kadıköy"},
+      "given": "Jordan", "surname": "Example", "sex": "F",
+      "relation": "Subject",
+      "birth": {"date": "1990-04-11", "place": "Lewisham, London"},
       "death": null, "living": true,
       "father": "pF", "mother": "pM",
-      "father_name": "Murat", "mother_name": "Ayşe",
-      "registry": {"province": "İzmir", "district": "Konak", "locality": "Alsancak Mahallesi", "cilt_hane_bsn": "12-34-5"},
-      "residences": [{"type": "emig", "place": "Selanik", "date": "1924"}],
-      "notes": "Family says they came on a steamer from Selanik."
+      "father_name": "Michael", "mother_name": "Abena",
+      "registry": null,
+      "residences": [{"type": "resi", "place": "Brixton, London", "date": "1990/2008"}],
+      "notes": "Grandmother says the family's hometown is Kumasi, although she was born in Accra."
     }
   ],
-  "events": [{"type": "marriage", "people": ["pF", "pM"], "date": "1988", "place": "İstanbul"}],
-  "oral_history": [{"about": ["pFF"], "text": "Came with one trunk and a copper pot.", "from": "the user's aunt, 2026"}],
+  "events": [{"type": "marriage", "people": ["pF", "pM"], "date": "1986", "place": "Lambeth, London"}],
+  "oral_history": [{"about": ["pFF"], "text": "Came over on a ship to Southampton with one grip and a Bible.", "from": "the user's aunt, 2026"}],
   "review": []
 }
 ```
 
 Rules that matter downstream:
 - `id` is any unique string; `father`/`mother` point to ids. Unknown parents are `null`.
-- Dates: `"1903-04-12"` exact, `"1903"` year only, `"~1849"` approximate, `"1849/1851"` range. The Turkish register writes `01/07/YYYY` when only the year was known; the importer turns that into `"YYYY"`.
-- `registry` (Turkish *nüfus kaydı*) is where the household is entered in the civil register, not necessarily where anyone lived. For migrants it is often the settlement place assigned on arrival, so it is a research clue, not a residence.
+- Dates: `"1903-04-12"` exact, `"1903"` year only, `"~1849"` approximate, `"1849/1851"` range. Use the year alone when only the year is known; never invent a day or month.
+- `registry` is optional: where a birth, baptism or household was registered (a parish, a registration district, an estate), not necessarily where anyone lived. Treat it as a research clue, not a residence.
+- `hometown` is optional: for African families, the place the family says it comes from, which can differ from the birthplace. It is researched like a birthplace.
 - `oral_history` is family tradition. It goes into the story only with hedged wording.
 - `review` lists things the importer could not read cleanly; resolve them with the user before research.
 
@@ -45,38 +46,38 @@ One file collects every place, every claim and every source. `render_report.py` 
 
 ```json
 {
-  "title": "Selanik'ten Trabzon'a: Örnek ailesinin yüz yılı",
-  "lang": "tr",
+  "title": "From Mandeville and Kumasi to London: a century of the Example family",
+  "lang": "en",
   "summary": "One paragraph: what the research found, in plain words.",
   "places": {
-    "selanik": {
-      "name": "Selanik", "qid": "Q17151",
-      "names": {"el": "Θεσσαλονίκη", "en": "Thessaloniki", "lad": "Salonik"},
-      "raw": ["Selanik", "Selanik Yunanistan"],
-      "c": [22.944, 40.64],
-      "then": "Selanik vilayeti merkezi, Osmanlı (1912'ye kadar)",
-      "now": "Thessaloniki, Yunanistan",
+    "mandeville": {
+      "name": "Mandeville", "qid": "Q…",
+      "names": {"en": "Mandeville"},
+      "raw": ["Mandeville", "Mandeville, Jamaica"],
+      "c": [-77.505, 18.042],
+      "then": "Chief town of Manchester parish, British colony of Jamaica",
+      "now": "Mandeville, Jamaica",
       "people": ["pFFF", "pFFM"],
       "summary": "Two or three sentences on the place in the family's years."
     }
   },
   "claims": [
     {
-      "id": "c1", "place": "selanik", "when": "1912-11-08", "topic": "war",
-      "text": "Yunan ordusu 8 Kasım 1912'de Selanik'e girdi; şehir Osmanlı yönetiminden çıktı.",
+      "id": "c1", "place": "mandeville", "when": "1907-01-14", "topic": "disaster",
+      "text": "An earthquake on 14 January 1907 destroyed much of Kingston, Jamaica's capital.",
       "confidence": "documented",
       "sources": ["s1"],
       "people": ["pFFF"]
     }
   ],
   "world": [
-    {"date": "1923-01-30", "scope": "country", "text": "Lozan'da Türk-Yunan nüfus mübadelesi sözleşmesi imzalandı.", "sources": ["s2"]}
+    {"date": "1948-06-22", "scope": "country", "text": "HMT Empire Windrush arrives at Tilbury.", "sources": ["s2"]}
   ],
   "sources": {
     "s1": {"kind": "paper", "author": "…", "title": "…", "where": "Journal, vol(issue), pages", "year": "2019",
            "doi": "10.xxxx/…", "url": "https://…", "accessed": "2026-11-26", "note": "p. 14: the date and the entry of the troops"}
   },
-  "open_questions": ["Which ship? The passenger lists for 1924 are not online; the Lozan Mübadilleri Vakfı may know."]
+  "open_questions": ["Which ship? The inbound passenger lists (BT 26) are searchable by name only; ask the family before searching."]
 }
 ```
 
@@ -89,12 +90,12 @@ One file collects every place, every claim and every source. `render_report.py` 
 
 | file | what it holds |
 |---|---|
-| `meta.json` | `{"lang": "tr", "title": "...", "ui": {"route": "temsili güzergâh", "sources": "Kaynaklar", "publicDomain": "kamu malı", "noRestrictions": "kısıtlama yok", "commons": "Wikimedia Commons"}, "sourcesText": "Aile bilgileri: …\nSeslendirme: …"}` |
-| `branches.json` | lineages and their colours: `{"selanik": {"label": "Baba tarafı · Selanik", "color": "#7fb1e6"}, …}`. Colour is optional; a palette fills it in. |
-| `places.json` | family places: `{"selanik": {"n": "Selanik", "c": [22.944, 40.64], "b": "selanik", "dx": 14, "dy": 10, "anchor": "start", "minor": false, "onlyFar": false, "zoomName": "…", "farName": "…"}}` |
-| `context.json` | `{"labels": [{"n": "İstanbul", "c": [28.98, 41.02], "dx": -14, "dy": -12, "anchor": "end", "minor": false, "onlyIn": ["scene-id"], "hideIn": []}], "seas": [{"n": "Ege Denizi", "c": [25.0, 38.9]}]}`: neighbouring cities for orientation, never family places |
-| `routes.json` | `[{"id": "sel-izm", "b": "selanik", "pts": [[lon,lat], …], "dotted": true, "boat": true, "bend": 0.2}]`. 2 points become an arc (`bend` sets the curvature); 3+ points become a smooth curve through them. `dotted` = representative route (the exact path is unknown); `boat` = a ship icon moves along it. |
-| `zones.json` | optional highlighted areas: `[{"id": "exempt", "fill": [[lon,lat]…], "line": [[lon,lat]…], "fillColor": "#e9a25a", "lineColor": "#6fa8dc", "labels": [["Batı Trakya: muaf", [25.45, 41.12], 30]]}]` |
+| `meta.json` | `{"lang": "en-GB", "title": "...", "ui": {"route": "representative route", "sources": "Sources", "publicDomain": "public domain", "noRestrictions": "no restrictions", "commons": "Wikimedia Commons"}, "sourcesText": "Family details: …\nVoice: …"}` |
+| `branches.json` | lineages and their colours: `{"jamaica": {"label": "Father's side · Jamaica", "color": "#7fb1e6"}, …}`. Colour is optional; a palette fills it in. |
+| `places.json` | family places: `{"mandeville": {"n": "Mandeville", "c": [-77.505, 18.042], "b": "jamaica", "dx": 14, "dy": 10, "anchor": "start", "minor": false, "onlyFar": false, "zoomName": "…", "farName": "…"}}` |
+| `context.json` | `{"labels": [{"n": "Kingston", "c": [-76.79, 17.99], "dx": -14, "dy": -12, "anchor": "end", "minor": false, "onlyIn": ["scene-id"], "hideIn": []}], "seas": [{"n": "Caribbean Sea", "c": [-75.0, 15.5]}]}`: neighbouring cities for orientation, never family places |
+| `routes.json` | `[{"id": "kin-sou", "b": "jamaica", "pts": [[lon,lat], …], "dotted": true, "boat": true, "bend": 0.2}]`. 2 points become an arc (`bend` sets the curvature); 3+ points become a smooth curve through them. `dotted` = representative route (the exact path is unknown); `boat` = a ship icon moves along it. |
+| `zones.json` | optional highlighted areas: `[{"id": "exempt", "fill": [[lon,lat]…], "line": [[lon,lat]…], "fillColor": "#e9a25a", "lineColor": "#6fa8dc", "labels": [["Asante kingdom (approx.)", [-1.6, 7.0], 0]]}]` |
 | `credits.json` | written by `commons_fetch.py`: `{"key": {"file": "key.jpg", "title": "File:…", "author": "…", "license": "CC BY-SA 4.0", "page": "https://commons…", "w": 1800, "h": 1200}}` |
 | `geo.json` | written by `npm run geo` |
 | `timeline.json` | written by `npm run vo` |
@@ -107,21 +108,20 @@ An array of scenes in screen order. Each scene is one camera position and two to
 
 ```json
 {
-  "id": "mubadele",
-  "part": "Baba tarafı · Selanik",
-  "b": "selanik",
-  "years": "1924",
-  "title": "Bir vapur, bir sandık",
-  "cam": [22.5, 38.2, 27.5, 41.2],
-  "cardKick": "Bölüm II", "card": "Mübadele", "cardSub": "1923 – 1924",
-  "places": ["izmir"],
-  "focus": ["selanik", "izmir"],
-  "routes": [["sel-izm", 0.15, 0.85]],
-  "zone": "exempt",
-  "facts": ["#Selanik → İzmir", "Mübadil hane · 1924", "W|30 Ocak 1923 · Lozan sözleşmesi"],
+  "id": "crossing",
+  "part": "Father's side · Jamaica",
+  "b": "jamaica",
+  "years": "1955",
+  "title": "A ship to Southampton",
+  "cam": [-80, 15, -0.5, 53],
+  "cardKick": "Part II", "card": "The crossing", "cardSub": "1955",
+  "places": ["brixton"],
+  "focus": ["mandeville", "brixton"],
+  "routes": [["kin-sou", 0.15, 0.85]],
+  "facts": ["#Kingston → Southampton", "Winston · aged 27", "W|22 June 1948 · Windrush at Tilbury"],
   "say": ["Line one of narration.", "Line two."],
-  "imgs": [[1, "vapur", "Mübadil taşıyan bir vapur, 1924", 2]],
-  "origins": [["Selanik", 50, "selanik"], ["Trabzon", 50, "trabzon"]],
+  "imgs": [[1, "ship", "A migrant ship at Southampton, 1950s", 2]],
+  "origins": [["Jamaica", 50, "jamaica"], ["Ghana", 50, "ghana"]],
   "dur": 6,
   "credits": false
 }

@@ -12,13 +12,7 @@ sys.path.insert(0, __import__("os").path.dirname(__file__))
 from tree_tool import generations, load, name, year  # noqa: E402
 
 UI = {
-    "tr": {"people": "Kişiler", "gen": "Kuşak", "born": "Doğum", "died": "Ölüm", "reg": "Nüfus kaydı", "places": "Yerler ve tarihleri",
-           "timeline": "Zaman çizelgesi", "sources": "Kaynaklar", "open": "Açık sorular", "mix": "Köken dağılımı",
-           "conf": {"documented": "belgeli", "probable": "güçlü olasılık", "tradition": "aile/yerel anlatı", "speculative": "tahmin"},
-           "then": "O zaman", "now": "Bugün", "names": "Diğer adları", "family": "Ailede", "world": "Dünya", "country": "Ülke",
-           "region": "Bölge", "subject": "Kendisi", "gens": {0: "Kendisi", 1: "Ebeveynler", 2: "Büyükanne/babalar", 3: "Büyük büyükler"},
-           "living": "yaşıyor", "accessed": "erişim"},
-    "en": {"people": "People", "gen": "Generation", "born": "Born", "died": "Died", "reg": "Civil register", "places": "Places and their history",
+    "en": {"people": "People", "gen": "Generation", "born": "Born", "died": "Died", "reg": "Hometown / register", "places": "Places and their history",
            "timeline": "Timeline", "sources": "Sources", "open": "Open questions", "mix": "Ancestry by origin",
            "conf": {"documented": "documented", "probable": "probable", "tradition": "family/local tradition", "speculative": "speculative"},
            "then": "Then", "now": "Now", "names": "Other names", "family": "Family", "world": "World", "country": "Country",
@@ -32,7 +26,7 @@ e = lambda s: html.escape(str(s or ""))
 def main(tree_path, dossier_path, out):
     t, P = load(tree_path)
     d = json.load(open(dossier_path, encoding="utf-8"))
-    lang = d.get("lang", "tr")
+    lang = d.get("lang", "en")
     L = UI.get(lang, UI["en"])
     src_ids = list(d.get("sources", {}))
     num = {s: i + 1 for i, s in enumerate(src_ids)}
@@ -60,7 +54,7 @@ def main(tree_path, dossier_path, out):
     walk(t["subject"], 1.0)
     mix = sorted(share.items(), key=lambda kv: -kv[1])
     palette = ["#3a6ea5", "#a0662b", "#2f7d4f", "#8a5a9e", "#b5485d", "#9a8a2a", "#2f8a86", "#6b7280"]
-    pct = lambda w: (lambda v: "%" + v.replace(".", ",") if lang == "tr" else v + "%")(f"{round(w * 100, 2):g}")
+    pct = lambda w: (lambda v: v + "%")(f"{round(w * 100, 2):g}")
     bar = "".join(f'<span style="width:{w * 100:.2f}%;background:{palette[i % 8]}" title="{e(pl)} {pct(w)}"></span>' for i, (pl, w) in enumerate(mix))
     legend = "".join(f'<li><i style="background:{palette[i % 8]}"></i>{pct(w)} {e(pl)}</li>' for i, (pl, w) in enumerate(mix))
 
@@ -72,7 +66,8 @@ def main(tree_path, dossier_path, out):
         for pid in sorted((k for k, v in gen.items() if v == g), key=lambda k: year(P[k]["birth"].get("date")) or 0):
             p = P[pid]
             reg = p.get("registry") or {}
-            regs = " / ".join(x for x in (reg.get("province"), reg.get("district"), reg.get("locality")) if x)
+            reg = {"locality": reg} if isinstance(reg, str) else reg
+            regs = " / ".join(x for x in (p.get("hometown"), reg.get("province"), reg.get("district"), reg.get("locality")) if x)
             dd = p.get("death") or {}
             died = L["living"] if p.get("living") else (dd.get("date") or "?")
             rows.append(f'<tr><td>{e(name(p))}<div class="rel">{e(p.get("relation") or "")}</div></td><td>{e(p["birth"].get("date"))}</td>'
