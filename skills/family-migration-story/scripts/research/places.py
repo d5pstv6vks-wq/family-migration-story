@@ -1,8 +1,8 @@
 # Resolve a place name (as written in a civil register) to Wikidata candidates: coordinates, names in
-# other languages and scripts (old names matter: Karaferye = Βέροια, Veria), the administrative
+# other languages and scripts (old names matter: Gold Coast = Ghana, Cape Coast = Oguaa, Lagos = Èkó), the administrative
 # chain, population and the Wikipedia articles to read next.
 #
-# usage: python3 -I places.py "Karaferye" [--lang tr] [--n 5] [--near 22.2,40.52]
+# usage: python3 -I places.py "Mandeville, Jamaica" [--lang en] [--n 5] [--near -77.5,18.04]
 #        python3 -I places.py --qid Q1018427
 #
 # Send only the place name. Never put a person's name in a query.
@@ -10,7 +10,7 @@ import json, sys, time, urllib.parse, urllib.request
 
 UA = {"User-Agent": "family-history-research/1.0 (personal, non-commercial)"}
 API = "https://www.wikidata.org/w/api.php?"
-LANGS = ["tr", "en", "el", "bg", "sr", "bs", "hr", "mk", "sq", "ro", "hu", "ru", "uk", "hy", "ka", "az", "ar", "fa", "de", "fr", "it", "pl", "he", "yi"]
+LANGS = ["en", "fr", "es", "pt", "nl", "de", "ht", "pap", "srn", "jam", "ak", "tw", "ee", "gaa", "yo", "ig", "ha", "ff", "wo", "ln", "sw", "am", "so", "zu", "xh", "sn", "ar"]
 
 
 def get(params):
@@ -88,7 +88,7 @@ def describe(qids, lang):
 def main():
     a = sys.argv[1:]
     opt = lambda k, d=None: a[a.index(k) + 1] if k in a else d
-    lang, n = opt("--lang", "tr"), int(opt("--n", "5"))
+    lang, n = opt("--lang", "en"), int(opt("--n", "5"))
     if "--qid" in a:
         print(json.dumps(describe([opt("--qid")], lang), ensure_ascii=False, indent=1))
         return

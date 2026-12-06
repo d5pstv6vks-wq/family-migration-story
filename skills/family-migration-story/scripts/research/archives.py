@@ -1,12 +1,12 @@
 # Search digitised archives and libraries that offer free, keyless APIs, and print ready-made search
 # links for the important archives that have no API (read those with WebFetch or the browser).
 #
-# usage: python3 -I archives.py "Kavala tobacco" ["Salonique 1912" ...] [--n 8] [--only ia,europeana] [--links]
+# usage: python3 -I archives.py "Jamaica Blue Book 1910" ["Gold Coast cocoa 1920" ...] [--n 8] [--only ia,europeana] [--links]
 #
-#   ia         Internet Archive: digitised books, Ottoman salnames, travel accounts, old periodicals
+#   ia         Internet Archive: digitised books, colonial Blue Books and annual reports, travel accounts, old periodicals
 #   europeana  Europeana aggregate of European libraries, archives, museums (public demo key)
 #   --links    also print search URLs for archives that block scripts or have no API: Library of Congress,
-#              Gallica, Ottoman state archives, DergiPark, HathiTrust, ANNO, ... (open them with WebFetch
+#              UK National Archives, dLOC, Endangered Archives, SlaveVoyages, HathiTrust, ... (open them with WebFetch
 #              or the browser; do not try to get around a site that refuses automated clients)
 #
 # Query with place + period + topic words. Never include a family member's name.
@@ -45,19 +45,19 @@ def europeana(q, n):
 
 
 LINKS = {
-    "Ottoman State Archives catalogue (BOA, Devlet Arşivleri)": "https://katalog.devletarsivleri.gov.tr/",
-    "DergiPark (Turkish journals)": "https://dergipark.org.tr/tr/search?q={q}",
-    "YÖK Ulusal Tez Merkezi (Turkish theses)": "https://tez.yok.gov.tr/UlusalTezMerkezi/",
-    "Nişanyan Map / Index Anatolicus (old & new village names)": "https://www.nisanyanmap.com/?q={q}",
+    "UK National Archives, Discovery (Colonial Office files: CO 137 Jamaica, CO 96 Gold Coast, CO 583 Nigeria ...)": "https://discovery.nationalarchives.gov.uk/results/r?_q={q}",
+    "Digital Library of the Caribbean (dLOC: newspapers, gazettes, maps)": "https://dloc.com/",
+    "National Library of Jamaica Digital Collection": "https://nljdigital.nlj.gov.jm/",
+    "Legacies of British Slavery, UCL (estates and slave compensation, by place)": "https://www.ucl.ac.uk/lbs/",
+    "SlaveVoyages (trans-Atlantic and intra-American voyages)": "https://www.slavevoyages.org/",
+    "British Library Endangered Archives Programme (digitised African and Caribbean records)": "https://eap.bl.uk/",
+    "Caribbean and African Studies in JSTOR (open content filter)": "https://www.jstor.org/action/doBasicSearch?Query={q}",
     "Google Books": "https://www.google.com/search?tbm=bks&q={q}",
     "HathiTrust full-text search": "https://babel.hathitrust.org/cgi/ls?q1={q};anyall1=phrase;lmt=ft",
-    "JSTOR (open content filter)": "https://www.jstor.org/action/doBasicSearch?Query={q}",
-    "ANNO, Austrian newspapers (Bosnia, Habsburg Balkans)": "https://anno.onb.ac.at/anno-suche#searchMode=simple&query={q}",
-    "Greek press archive, National Library of Greece": "https://efimeris.nlg.gr/",
-    "SALT Research (Ottoman photos, maps, postcards)": "https://archives.saltresearch.org/discover?query={q}",
-    "Library of Congress (photos, maps; Abdul Hamid II albums)": "https://www.loc.gov/photos/?q={q}",
+    "Library of Congress (photos, maps)": "https://www.loc.gov/photos/?q={q}",
     "Chronicling America (US press 1770-1963)": "https://www.loc.gov/collections/chronicling-america/?q={q}",
-    "Gallica, BnF (French press on the Levant and Balkans)": "https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&query=gallica%20all%20%22{q}%22",
+    "Gallica, BnF (French Caribbean and West Africa)": "https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&query=gallica%20all%20%22{q}%22",
+    "Delpher (Dutch Caribbean and Suriname press)": "https://www.delpher.nl/nl/kranten/results?query={q}",
     "Wikimedia Commons": "https://commons.wikimedia.org/w/index.php?search={q}&title=Special:MediaSearch&type=image",
 }
 

@@ -47,7 +47,7 @@ export const col = (b: Branch): string =>
   b === "all" ? BASE.ink : BRANCHES[b]?.color || PALETTE[Math.max(0, branchKeys.indexOf(b)) % PALETTE.length];
 
 export type Meta = {
-  lang: string; // BCP-47, used for upper-casing (Turkish needs "tr": i -> İ)
+  lang: string; // BCP-47, used for upper-casing (e.g. "en-GB")
   title?: string;
   ui: { route: string; sources: string; publicDomain: string; noRestrictions: string; commons: string };
   sourcesText: string; // paragraph on the closing credits screen
