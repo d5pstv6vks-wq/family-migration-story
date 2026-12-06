@@ -1,0 +1,218 @@
+{
+ "subject": "p0",
+ "source": {
+  "type": "example (fictional family)",
+  "file": null,
+  "imported": "2026-12-06"
+ },
+ "people": [
+  {
+   "id": "p0",
+   "given": "Jordan",
+   "surname": "Example",
+   "sex": "F",
+   "relation": "Subject",
+   "birth": {
+    "date": "1990-04-11",
+    "place": "Lewisham, London"
+   },
+   "death": null,
+   "living": true,
+   "father": "pF",
+   "mother": "pM"
+  },
+  {
+   "id": "pF",
+   "given": "Michael",
+   "surname": "Example",
+   "sex": "M",
+   "relation": "Father",
+   "birth": {
+    "date": "1960-07-19",
+    "place": "Brixton, London"
+   },
+   "death": null,
+   "living": true,
+   "father": "pFF",
+   "mother": "pFM"
+  },
+  {
+   "id": "pM",
+   "given": "Abena",
+   "surname": "Example",
+   "sex": "F",
+   "relation": "Mother",
+   "birth": {
+    "date": "1958",
+    "place": "Kumasi"
+   },
+   "death": null,
+   "living": true,
+   "father": "pMF",
+   "mother": "pMM",
+   "hometown": "Kumasi",
+   "residences": [
+    {
+     "type": "emig",
+     "place": "Lambeth, London",
+     "date": "1976"
+    }
+   ]
+  },
+  {
+   "id": "pFF",
+   "given": "Winston",
+   "surname": "Example",
+   "sex": "M",
+   "relation": "Father's father",
+   "birth": {
+    "date": "1928",
+    "place": "Mandeville, Jamaica"
+   },
+   "death": {
+    "date": "2009-03-02"
+   },
+   "living": false,
+   "father": "pFFF",
+   "mother": "pFFM",
+   "residences": [
+    {
+     "type": "emig",
+     "place": "Brixton, London",
+     "date": "1955"
+    }
+   ]
+  },
+  {
+   "id": "pFM",
+   "given": "Gloria",
+   "surname": "Example",
+   "sex": "F",
+   "relation": "Father's mother",
+   "birth": {
+    "date": "1931",
+    "place": "Kingston, Jamaica"
+   },
+   "death": {
+    "date": "2016-10-21"
+   },
+   "living": false,
+   "father": null,
+   "mother": null,
+   "residences": [
+    {
+     "type": "emig",
+     "place": "Brixton, London",
+     "date": "1957"
+    }
+   ]
+  },
+  {
+   "id": "pFFF",
+   "given": "Joseph",
+   "surname": "Example",
+   "sex": "M",
+   "relation": "Father's father's father",
+   "birth": {
+    "date": "1898",
+    "place": "Mandeville, Jamaica"
+   },
+   "death": {
+    "date": "1965"
+   },
+   "living": false,
+   "father": null,
+   "mother": null
+  },
+  {
+   "id": "pFFM",
+   "given": "Clarice",
+   "surname": "Example",
+   "sex": "F",
+   "relation": "Father's father's mother",
+   "birth": {
+    "date": "1902",
+    "place": "Mandeville, Jamaica"
+   },
+   "death": {
+    "date": "1979"
+   },
+   "living": false,
+   "father": null,
+   "mother": null
+  },
+  {
+   "id": "pMF",
+   "given": "Kwame",
+   "surname": "Mensah",
+   "sex": "M",
+   "relation": "Mother's father",
+   "birth": {
+    "date": "1926",
+    "place": "Kumasi"
+   },
+   "death": {
+    "date": "1999-08-14"
+   },
+   "living": false,
+   "father": null,
+   "mother": null,
+   "hometown": "Kumasi"
+  },
+  {
+   "id": "pMM",
+   "given": "Akosua",
+   "surname": "Mensah",
+   "sex": "F",
+   "relation": "Mother's mother",
+   "birth": {
+    "date": "1930",
+    "place": "Kumasi"
+   },
+   "death": {
+    "date": "2012-01-30"
+   },
+   "living": false,
+   "father": null,
+   "mother": null,
+   "hometown": "Kumasi"
+  }
+ ],
+ "events": [
+  {
+   "type": "marriage",
+   "people": [
+    "pFF",
+    "pFM"
+   ],
+   "date": "1957",
+   "place": "Lambeth, London"
+  },
+  {
+   "type": "marriage",
+   "people": [
+    "pF",
+    "pM"
+   ],
+   "date": "1986",
+   "place": "Lambeth, London"
+  }
+ ],
+ "oral_history": [
+  {
+   "about": [
+    "pFF"
+   ],
+   "text": "Winston came over in 1955 on a ship to Southampton, with one suitcase and his Bible. Gloria followed him two years later.",
+   "from": "example"
+  },
+  {
+   "about": [
+    "pM"
+   ],
+   "text": "Abena came to London in 1976 to train as a nurse.",
+   "from": "example"
+  }
+ ],
+ "review": []
+}

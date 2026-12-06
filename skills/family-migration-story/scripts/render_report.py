@@ -12,7 +12,7 @@ sys.path.insert(0, __import__("os").path.dirname(__file__))
 from tree_tool import generations, load, name, year  # noqa: E402
 
 UI = {
-    "en": {"people": "People", "gen": "Generation", "born": "Born", "died": "Died", "reg": "Civil register", "places": "Places and their history",
+    "en": {"people": "People", "gen": "Generation", "born": "Born", "died": "Died", "reg": "Hometown / register", "places": "Places and their history",
            "timeline": "Timeline", "sources": "Sources", "open": "Open questions", "mix": "Ancestry by origin",
            "conf": {"documented": "documented", "probable": "probable", "tradition": "family/local tradition", "speculative": "speculative"},
            "then": "Then", "now": "Now", "names": "Other names", "family": "Family", "world": "World", "country": "Country",
@@ -66,7 +66,8 @@ def main(tree_path, dossier_path, out):
         for pid in sorted((k for k, v in gen.items() if v == g), key=lambda k: year(P[k]["birth"].get("date")) or 0):
             p = P[pid]
             reg = p.get("registry") or {}
-            regs = " / ".join(x for x in (reg.get("province"), reg.get("district"), reg.get("locality")) if x)
+            reg = {"locality": reg} if isinstance(reg, str) else reg
+            regs = " / ".join(x for x in (p.get("hometown"), reg.get("province"), reg.get("district"), reg.get("locality")) if x)
             dd = p.get("death") or {}
             died = L["living"] if p.get("living") else (dd.get("date") or "?")
             rows.append(f'<tr><td>{e(name(p))}<div class="rel">{e(p.get("relation") or "")}</div></td><td>{e(p["birth"].get("date"))}</td>'

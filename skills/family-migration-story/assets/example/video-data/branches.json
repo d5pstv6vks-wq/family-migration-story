@@ -1,14 +1,14 @@
 {
- "selanik": {
-  "label": "Baba tarafı · Selanik",
+ "jamaica": {
+  "label": "Father's side · Jamaica",
   "color": "#7fb1e6"
  },
- "of": {
-  "label": "Anne tarafı · Of",
+ "ghana": {
+  "label": "Mother's side · Ghana",
   "color": "#78cf95"
  },
- "ist": {
-  "label": "İstanbul",
+ "london": {
+  "label": "London",
   "color": "#e9a25a"
  }
 }

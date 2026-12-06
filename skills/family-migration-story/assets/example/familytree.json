@@ -3,18 +3,18 @@
  "source": {
   "type": "example (fictional family)",
   "file": null,
-  "imported": "2026-11-26"
+  "imported": "2026-12-06"
  },
  "people": [
   {
    "id": "p0",
-   "given": "Deniz",
-   "surname": "Örnek",
+   "given": "Jordan",
+   "surname": "Example",
    "sex": "F",
-   "relation": "Kendisi",
+   "relation": "Subject",
    "birth": {
-    "date": "1992-04-11",
-    "place": "Kadıköy"
+    "date": "1990-04-11",
+    "place": "Lewisham, London"
    },
    "death": null,
    "living": true,
@@ -23,13 +23,13 @@
   },
   {
    "id": "pF",
-   "given": "Murat",
-   "surname": "Örnek",
+   "given": "Michael",
+   "surname": "Example",
    "sex": "M",
-   "relation": "Babası",
+   "relation": "Father",
    "birth": {
-    "date": "1960-09-02",
-    "place": "İzmir"
+    "date": "1960-07-19",
+    "place": "Brixton, London"
    },
    "death": null,
    "living": true,
@@ -38,150 +38,179 @@
   },
   {
    "id": "pM",
-   "given": "Ayşe",
-   "surname": "Örnek",
+   "given": "Abena",
+   "surname": "Example",
    "sex": "F",
-   "relation": "Annesi",
+   "relation": "Mother",
    "birth": {
-    "date": "1964-03-18",
-    "place": "Of"
+    "date": "1958",
+    "place": "Kumasi"
    },
    "death": null,
    "living": true,
    "father": "pMF",
-   "mother": "pMM"
+   "mother": "pMM",
+   "hometown": "Kumasi",
+   "residences": [
+    {
+     "type": "emig",
+     "place": "Lambeth, London",
+     "date": "1976"
+    }
+   ]
   },
   {
    "id": "pFF",
-   "given": "Hasan",
-   "surname": "Örnek",
+   "given": "Winston",
+   "surname": "Example",
    "sex": "M",
-   "relation": "Babasının Babası",
+   "relation": "Father's father",
    "birth": {
-    "date": "1925",
-    "place": "İzmir"
+    "date": "1928",
+    "place": "Mandeville, Jamaica"
    },
    "death": {
-    "date": "1998-01-07"
+    "date": "2009-03-02"
    },
    "living": false,
    "father": "pFFF",
-   "mother": "pFFM"
+   "mother": "pFFM",
+   "residences": [
+    {
+     "type": "emig",
+     "place": "Brixton, London",
+     "date": "1955"
+    }
+   ]
   },
   {
    "id": "pFM",
-   "given": "Fatma",
-   "surname": "Örnek",
+   "given": "Gloria",
+   "surname": "Example",
    "sex": "F",
-   "relation": "Babasının Annesi",
+   "relation": "Father's mother",
    "birth": {
-    "date": "1930",
-    "place": "İzmir"
+    "date": "1931",
+    "place": "Kingston, Jamaica"
    },
    "death": {
-    "date": "2010-05-30"
+    "date": "2016-10-21"
    },
    "living": false,
    "father": null,
-   "mother": null
+   "mother": null,
+   "residences": [
+    {
+     "type": "emig",
+     "place": "Brixton, London",
+     "date": "1957"
+    }
+   ]
   },
   {
    "id": "pFFF",
-   "given": "Ali",
-   "surname": "Örnek",
+   "given": "Joseph",
+   "surname": "Example",
    "sex": "M",
-   "relation": "Babasının Babasının Babası",
+   "relation": "Father's father's father",
    "birth": {
-    "date": "1895",
-    "place": "Selanik"
+    "date": "1898",
+    "place": "Mandeville, Jamaica"
    },
    "death": {
-    "date": "1961-11-12"
+    "date": "1965"
    },
    "living": false,
    "father": null,
-   "mother": null,
-   "registry": {
-    "province": "İzmir",
-    "district": "Karşıyaka",
-    "locality": "Bahariye Mahallesi"
-   }
+   "mother": null
   },
   {
    "id": "pFFM",
-   "given": "Emine",
-   "surname": "Örnek",
+   "given": "Clarice",
+   "surname": "Example",
    "sex": "F",
-   "relation": "Babasının Babasının Annesi",
+   "relation": "Father's father's mother",
    "birth": {
-    "date": "1900",
-    "place": "Selanik"
+    "date": "1902",
+    "place": "Mandeville, Jamaica"
    },
    "death": {
-    "date": "1975-02-03"
+    "date": "1979"
+   },
+   "living": false,
+   "father": null,
+   "mother": null
+  },
+  {
+   "id": "pMF",
+   "given": "Kwame",
+   "surname": "Mensah",
+   "sex": "M",
+   "relation": "Mother's father",
+   "birth": {
+    "date": "1926",
+    "place": "Kumasi"
+   },
+   "death": {
+    "date": "1999-08-14"
    },
    "living": false,
    "father": null,
    "mother": null,
-   "registry": {
-    "province": "İzmir",
-    "district": "Karşıyaka",
-    "locality": "Bahariye Mahallesi"
-   }
-  },
-  {
-   "id": "pMF",
-   "given": "Mehmet",
-   "surname": "Yılmaz",
-   "sex": "M",
-   "relation": "Annesinin Babası",
-   "birth": {
-    "date": "1935",
-    "place": "Of"
-   },
-   "death": {
-    "date": "2004-08-21"
-   },
-   "living": false,
-   "father": null,
-   "mother": null
+   "hometown": "Kumasi"
   },
   {
    "id": "pMM",
-   "given": "Zehra",
-   "surname": "Yılmaz",
+   "given": "Akosua",
+   "surname": "Mensah",
    "sex": "F",
-   "relation": "Annesinin Annesi",
+   "relation": "Mother's mother",
    "birth": {
-    "date": "1938",
-    "place": "Of"
+    "date": "1930",
+    "place": "Kumasi"
    },
    "death": {
-    "date": "2015-12-09"
+    "date": "2012-01-30"
    },
    "living": false,
    "father": null,
-   "mother": null
+   "mother": null,
+   "hometown": "Kumasi"
   }
  ],
  "events": [
   {
    "type": "marriage",
    "people": [
+    "pFF",
+    "pFM"
+   ],
+   "date": "1957",
+   "place": "Lambeth, London"
+  },
+  {
+   "type": "marriage",
+   "people": [
     "pF",
     "pM"
    ],
-   "date": "1988",
-   "place": "İstanbul"
+   "date": "1986",
+   "place": "Lambeth, London"
   }
  ],
  "oral_history": [
   {
    "about": [
-    "pFFF",
-    "pFFM"
+    "pFF"
    ],
-   "text": "1924'te tek bir sandıkla bir vapura binip İzmir'e gelmişler.",
+   "text": "Winston came over in 1955 on a ship to Southampton, with one suitcase and his Bible. Gloria followed him two years later.",
+   "from": "example"
+  },
+  {
+   "about": [
+    "pM"
+   ],
+   "text": "Abena came to London in 1976 to train as a nurse.",
    "from": "example"
   }
  ],

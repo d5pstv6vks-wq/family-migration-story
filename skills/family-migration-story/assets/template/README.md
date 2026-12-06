@@ -6,6 +6,6 @@ and on-screen words), credits.json (images), geo.json and timeline.json (generat
 
     npm run geo                                   # build the map for the places
     npm run check                                 # check story against data
-    npm run vo -- --engine yazgi --voice male-01  # narration (or --engine say --voice <macOS voice>)
+    npm run vo -- --engine kokoro --voice bf_emma # narration (or --engine sapi on Windows, say on macOS)
     npm run dev                                   # preview in Remotion Studio
     npm run render                                # out/master.mp4

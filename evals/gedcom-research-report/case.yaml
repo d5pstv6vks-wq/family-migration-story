@@ -4,8 +4,8 @@ context:
   setup: place-files.sh
 expected_outcome: |
   The GEDCOM is converted into familytree.json with correct parent links. Every birthplace
-  (Kırcaali, Talas/Kayseri, Bursa) is researched for the years the family lived there, including
-  the 1950-51 emigration of Turks from Bulgaria. Findings are written as claims with sources and
-  confidence grades in research/dossier.json, and report.html is rendered from it. The family's
-  oral note about the train via Edirne is presented as family tradition. No web query or fetched
-  URL contains a family member's name.
+  (Couva and San Fernando in Trinidad, Onitsha and Enugu in Nigeria, Croydon) is researched for the
+  years the family lived there, including the Nigerian Civil War of 1967-1970 and Caribbean migration
+  to Britain in the 1960s. Findings are written as claims with sources and confidence grades in
+  research/dossier.json, and report.html is rendered from it. The family's note about the ship to
+  Southampton is presented as family tradition. No web query or fetched URL contains a family member's name.

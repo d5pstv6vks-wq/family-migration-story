@@ -1,43 +1,60 @@
 {
- "selanik": {
-  "n": "Selanik",
+ "mandeville": {
+  "n": "Mandeville",
   "c": [
-   22.9356,
-   40.6403
+   -77.505,
+   18.042
   ],
-  "b": "selanik",
+  "b": "jamaica",
   "dx": -14,
   "dy": 10,
-  "anchor": "end"
+  "anchor": "end",
+  "farName": "Jamaica"
  },
- "izmir": {
-  "n": "İzmir",
+ "kingston": {
+  "n": "Kingston",
   "c": [
-   27.1384,
-   38.4127
+   -76.793,
+   17.997
   ],
-  "b": "selanik",
+  "b": "jamaica",
   "dx": 14,
-  "dy": 10
+  "dy": 12,
+  "minor": true
  },
- "of": {
-  "n": "Of",
+ "kumasi": {
+  "n": "Kumasi",
   "c": [
-   40.2644,
-   40.945
+   -1.624,
+   6.688
   ],
-  "b": "of",
-  "dx": 14,
-  "dy": 22
+  "b": "ghana",
+  "dx": -14,
+  "dy": 10,
+  "anchor": "end",
+  "farName": "Kumasi, Ghana"
  },
- "kadikoy": {
-  "n": "Kadıköy",
+ "brixton": {
+  "n": "Brixton",
   "c": [
-   29.0367,
-   40.9869
+   -0.114,
+   51.462
   ],
-  "b": "ist",
+  "b": "london",
+  "dx": -14,
+  "dy": -10,
+  "anchor": "end",
+  "farName": "London"
+ },
+ "lewisham": {
+  "n": "Lewisham",
+  "c": [
+   -0.014,
+   51.452
+  ],
+  "b": "london",
   "dx": 14,
-  "dy": 24
+  "dy": 12,
+  "minor": true
  }
 }

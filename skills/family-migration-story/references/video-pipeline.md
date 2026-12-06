@@ -7,11 +7,13 @@ Contents: 1. Set up · 2. Fill the data · 3. Map and checks · 4. Voice · 5. P
 ## 1. Set up
 
 ```bash
-zsh $SKILL/scripts/new_project.sh <workdir>/video     # copies assets/template, runs npm ci (Remotion 4)
-zsh $SKILL/scripts/setup_tts.sh                       # once per machine: ~/.cache/family-migration-story/venv
+python -I $SKILL/scripts/new_project.py <workdir>/video   # copies assets/template, runs npm ci (Remotion 4)
+python -I $SKILL/scripts/setup_tts.py                     # once per machine: ~/.cache/family-migration-story/venv
 ```
 
-Requirements: Node 20+, ffmpeg/ffprobe, uv (for the Python venv). The yazgi model (~1.2 GB) downloads on the first synthesis; faster-whisper "small" (~0.5 GB) on the first ASR check. Check free disk space first (`df -h ~`); keep at least 5 GB free.
+Requirements: Node 20+, ffmpeg/ffprobe, uv (for the Python venv), and espeak-ng (Kokoro uses it for unusual words). The Kokoro model and PyTorch (about 1-2 GB together) download on set-up and first synthesis; faster-whisper "small" (~0.5 GB) on the first ASR check. Check free disk space first; keep at least 5 GB free.
+
+On Windows, `python` is the Python launcher (`py` also works) and the venv Python is `%USERPROFILE%\.cache\family-migration-story\venv\Scripts\python.exe`. On macOS and Linux it is `~/.cache/family-migration-story/venv/bin/python`. Below, `$VENVPY` means that path.
 
 ## 2. Fill the data
 
@@ -39,21 +41,22 @@ npm run check    # story <-> data consistency (missing places/routes/images, lon
 
 ## 4. Voice
 
-Turkish, best quality (default):
+English, best quality (default; British voices):
 ```bash
-npm run vo -- --engine yazgi --voice male-01
+npm run vo -- --engine kokoro --voice bf_emma        # or bm_george, bm_lewis, bf_isabella
 ```
-Other languages (macOS built-in voices, e.g. `say -v '?'` lists them; English "Samantha", German "Anna", Greek "Melina"):
+Kokoro voices start with the accent and sex: `bf_`/`bm_` British female/male, `af_`/`am_` American. Offer the user a short sample of two voices if they care: synthesise the first scene with each (`--only <id>-1`).
+
+Fallbacks without the venv:
 ```bash
-npm run vo -- --engine say --voice Samantha
+npm run vo -- --engine sapi --voice "Microsoft Hazel Desktop"   # Windows built-in voices
+npm run vo -- --engine say  --voice Daniel                      # macOS built-in voices
 ```
 Then check every line by ear-proxy (local Whisper):
 ```bash
-~/.cache/family-migration-story/venv/bin/python -I $SKILL/scripts/asr_check.py . --lang tr
+$VENVPY -I $SKILL/scripts/asr_check.py . --lang en
 ```
-For each flagged line, add a seed to `scripts/seeds.json` (`{"scene-2": 11}`) and run `npm run vo -- --engine yazgi --only scene-2`. After editing narration text: `npm run vo -- --engine yazgi --only <changed lines>`; after editing anything else only: `npm run vo -- --timeline-only`.
-
-yazgi voices: male-01 … male-04, female-01 … female-04. male-01 held up best over long narration in testing; offer the user a short sample of two voices if they care.
+For each flagged line, respell the hard word phonetically in `story.json` (narration only) and run `npm run vo -- --engine kokoro --only <id>`. After editing narration text: `npm run vo -- --only <changed lines>`; after editing anything else only: `npm run vo -- --timeline-only`. `--speed 0.9` slows the voice down a little.
 
 ## 5. Preview and render
 
@@ -63,15 +66,15 @@ npx remotion still FamilyStory out/check/s-<n>.jpg --frame=<frame> --scale=0.5
 ```
 Take frames from `src/data/timeline.json` (scene `from` + ~120): a scene with a photo card, one with many facts, the closing origins scene, the credits. Read the JPGs and fix overlaps, then:
 ```bash
-npm run render        # out/master.mp4, h264 CRF 18. On an M-series Mac 2:15 of video took 1-5 min depending on machine load; budget ~0.5x-2x the video length.
+npm run render        # out/master.mp4, h264 CRF 18. On an M-series Mac 2:15 of video took 1-5 min; on an average Windows laptop budget about 1x-4x the video length.
 ```
 Run long renders in the background. Remotion Studio (`npm run dev`) is useful when the user wants to scrub through it live.
 
 ## 6. Deliver and QA
 
 ```bash
-zsh $SKILL/scripts/deliver.sh out/master.mp4 out/<name>     # <name>.mp4 (1080p) + <name>-720p.mp4, loudness -16 LUFS
-zsh $SKILL/scripts/qa_video.sh out/<name>.mp4 20 95 240     # loudness, long silences, subtitle-band jitter
+python -I $SKILL/scripts/deliver.py out/master.mp4 out/<name>     # <name>.mp4 (1080p) + <name>-720p.mp4, loudness -16 LUFS
+python -I $SKILL/scripts/qa_video.py out/<name>.mp4 20 95 240     # loudness, long silences, subtitle-band jitter
 ```
 Expect: integrated loudness about -16 LUFS; silences over 3.5 s only at chapter cards and the end; jitter PSNR `inf` (or > 45 dB) on still text.
 
@@ -87,4 +90,7 @@ Expect: integrated loudness about -16 LUFS; silences over 3.5 s only at chapter 
 | subtitle wraps to 3 lines | split the line in `story.json` (≤ 200 chars) |
 | narration too quiet | the delivery encode normalises to -16 LUFS; the master is not normalised |
 | a line mispronounces a name | respell it phonetically in `say` (keep the real spelling in facts) and resynthesize that line |
+| `espeak` or `phonemizer` error from Kokoro | install espeak-ng (Windows: the .msi from the espeak-ng releases page), open a new terminal, try again |
+| `UnicodeEncodeError` from a Python script on Windows | run `$env:PYTHONUTF8=1` in PowerShell, then run the script again |
+| `npm` or `ffmpeg` not found on Windows | install with `winget install OpenJS.NodeJS.LTS` / `winget install Gyan.FFmpeg`, then open a new terminal |
 | `npm run check` says timeline stale | text changed after synthesis: `npm run vo -- --engine … --only <ids>` |

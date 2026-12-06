@@ -1,265 +1,318 @@
 [
  {
-  "id": "selanik",
-  "part": "Baba tarafı · Selanik",
-  "b": "selanik",
-  "years": "1895",
-  "title": "Bir liman kenti",
+  "id": "island",
+  "part": "Father's side · Jamaica",
+  "b": "jamaica",
+  "years": "1898 – 1902",
+  "title": "A town in the hills",
   "cam": [
-   20.67,
-   39.9,
-   23.07,
-   41.3
+   -78.6,
+   17.55,
+   -76.0,
+   18.65
   ],
-  "cardKick": "Bölüm I",
-  "card": "Selanik",
-  "cardSub": "1895 – 1917",
+  "cardKick": "Part I",
+  "card": "Two homelands",
+  "cardSub": "1898 – 1930",
   "places": [
-   "selanik"
+   "mandeville"
   ],
   "focus": [
-   "selanik"
+   "mandeville"
   ],
   "facts": [
-   "#Baba tarafı",
-   "Ali · d. 1895, Selanik",
-   "Emine · d. 1900, Selanik"
+   "#Father's side",
+   "Joseph · born 1898, Mandeville",
+   "Clarice · born 1902, Mandeville",
+   "W|1 Aug 1838 · Full freedom in Jamaica"
   ],
   "say": [
-   "Hikâyen 1895'te, Osmanlı'nın en hareketli limanlarından Selanik'te başlıyor. Büyük deden Ali burada doğdu.",
-   "Yüzyıl başında şehrin en kalabalık topluluğu Yahudilerdi; Müslümanlar, Rumlar ve Bulgarlarla aynı çarşıyı paylaşıyorlardı.",
-   "Beş yıl sonra, 1900'de, büyük annen Emine de aynı şehirde dünyaya geldi."
+   "Your story starts in 1898, in Mandeville, a market town high in the hills of central Jamaica. Your great-grandfather Joseph was born here.",
+   "The town was laid out in 1816 for the new parish of Manchester. Before emancipation, the enslaved people of this parish worked on coffee farms, not sugar estates.",
+   "In 1902 your great-grandmother Clarice was born in the same town."
+  ]
+ },
+ {
+  "id": "quake",
+  "part": "Father's side · Jamaica",
+  "b": "jamaica",
+  "years": "1907",
+  "title": "The capital falls",
+  "cam": [
+   -80.6,
+   17.2,
+   -76.4,
+   18.85
+  ],
+  "places": [
+   "kingston"
+  ],
+  "focus": [
+   "kingston",
+   "mandeville"
+  ],
+  "facts": [
+   "W|14 Jan 1907 · Kingston earthquake",
+   "Joseph · aged 8"
+  ],
+  "say": [
+   "On 14 January 1907, an earthquake struck Kingston, the island's capital, about sixty miles east of Mandeville.",
+   "The shaking and the fire after it destroyed much of the city. Joseph was eight years old."
   ],
   "imgs": [
    [
     1,
-    "selanik1910",
-    "Selanik, 1910'lar"
+    "quake1907",
+    "Kingston after the earthquake, 1907"
    ]
   ]
  },
  {
-  "id": "balkan",
-  "part": "Baba tarafı · Selanik",
-  "b": "selanik",
-  "years": "1912",
-  "title": "Sınır yer değiştiriyor",
+  "id": "kumasi",
+  "part": "Mother's side · Ghana",
+  "b": "ghana",
+  "years": "1900 – 1930",
+  "title": "Meanwhile, in Asante",
   "cam": [
-   19.15,
-   39.3,
-   23.15,
-   41.6
-  ],
-  "focus": [
-   "selanik"
-  ],
-  "facts": [
-   "W|8 Kasım 1912 · Yunan ordusu Selanik'te",
-   "W|18 Ağustos 1917 · Büyük yangın"
-  ],
-  "say": [
-   "1912 sonbaharında Balkan Savaşı şehrin kapısına dayandı. 8 Kasım'da Yunan ordusu Selanik'e girdi.",
-   "Ali on yedi yaşındaydı ve doğduğu şehir artık başka bir devletin şehriydi.",
-   "Beş yıl sonra, Ağustos 1917'de çıkan büyük yangın şehrin tarihî merkezini kül etti."
-  ],
-  "imgs": [
-   [
-    2,
-    "yangin1917",
-    "Yangından sonra Selanik, 1917"
-   ]
-  ]
- },
- {
-  "id": "mubadele",
-  "part": "Baba tarafı · Selanik",
-  "b": "selanik",
-  "years": "1923 – 1924",
-  "title": "Bir vapur, bir sandık",
-  "cam": [
-   21.2,
-   37.6,
-   27.8,
-   41.5
-  ],
-  "cardKick": "Bölüm II",
-  "card": "Mübadele",
-  "cardSub": "1923 – 1924",
-  "places": [
-   "izmir"
-  ],
-  "focus": [
-   "selanik",
-   "izmir"
-  ],
-  "routes": [
-   [
-    "sel-izm",
-    0.12,
-    0.88
-   ]
-  ],
-  "facts": [
-   "#Selanik → İzmir",
-   "W|30 Ocak 1923 · Lozan'da mübadele sözleşmesi",
-   "Mübadil hane · 1924"
-  ],
-  "say": [
-   "30 Ocak 1923'te Lozan'da imzalanan sözleşmeyle Yunanistan'daki Müslümanlar ile Türkiye'deki Rumlar yer değiştirecekti.",
-   "Ailede anlatılana göre Ali ile Emine, 1924'te tek bir sandıkla bir vapura bindi.",
-   "Ege'yi geçip İzmir'e çıktılar. Geride doğdukları şehir, önlerinde hiç görmedikleri bir hayat vardı."
-  ]
- },
- {
-  "id": "izmir",
-  "part": "Baba tarafı · İzmir",
-  "b": "selanik",
-  "years": "1925 – 1934",
-  "title": "Yeni şehirde ilk çocuk",
-  "cam": [
-   26.4,
-   38.0,
-   27.8,
-   38.9
-  ],
-  "focus": [
-   "izmir"
-  ],
-  "facts": [
-   "Hasan · d. 1925, İzmir",
-   "W|21 Haziran 1934 · Soyadı Kanunu"
-  ],
-  "say": [
-   "1925'te İzmir'de büyük deden Hasan doğdu; ailenin bu topraklarda doğan ilk çocuğu.",
-   "1934'te çıkan Soyadı Kanunu'yla aile, bugün senin de taşıdığın Örnek soyadını aldı."
-  ]
- },
- {
-  "id": "of",
-  "part": "Anne tarafı · Of",
-  "b": "of",
-  "years": "1935",
-  "title": "O sırada Karadeniz'de",
-  "cam": [
-   38.09,
-   40.4,
-   40.69,
-   41.5
+   -6.9,
+   4.3,
+   -0.2,
+   8.4
   ],
   "places": [
-   "of"
+   "kumasi"
   ],
   "focus": [
-   "of"
+   "kumasi"
   ],
   "facts": [
-   "#Anne tarafı",
-   "Mehmet · d. 1935, Of",
-   "Zehra · d. 1938, Of"
+   "#Mother's side",
+   "W|1 Jan 1902 · Asante joins the Gold Coast",
+   "Kwame · born 1926, Kumasi",
+   "Akosua · born 1930, Kumasi"
   ],
   "say": [
-   "O sırada, bin kilometreden fazla doğuda, Trabzon'un Of ilçesinde annenin babası Mehmet doğdu.",
-   "Üç yıl sonra, 1938'de, aynı ilçede annenin annesi Zehra dünyaya geldi."
+   "Meanwhile, five thousand miles to the east, Kumasi had been the capital of the Asante kingdom for two hundred years.",
+   "After a last war against the British in 1900, Asante was made part of the Gold Coast colony in 1902.",
+   "Cocoa farms spread through the forest around the city. Here your grandfather Kwame was born in 1926, and your grandmother Akosua in 1930.",
+   "In Akan tradition their names tell the day of birth: Kwame is a Saturday boy, Akosua a Sunday girl."
   ],
   "imgs": [
    [
     0,
-    "trabzon",
-    "Trabzon, Çömlekçi · D. Ermakov, 1916 öncesi",
+    "kumasi1900",
+    "The British fort at Kumasi, 1900",
     2
    ]
   ]
  },
  {
-  "id": "istanbul",
-  "part": "İstanbul",
-  "b": "ist",
-  "years": "1960 – 1992",
-  "title": "İki çizgi buluşuyor",
+  "id": "winston",
+  "part": "Father's side · Jamaica",
+  "b": "jamaica",
+  "years": "1928 – 1954",
+  "title": "A new generation",
   "cam": [
-   22.0,
-   37.4,
-   45.0,
-   42.4
-  ],
-  "cardKick": "Bölüm III",
-  "card": "İstanbul",
-  "cardSub": "1960 – 1992",
-  "places": [
-   "kadikoy"
+   -79.0,
+   17.4,
+   -75.9,
+   18.7
   ],
   "focus": [
-   "izmir",
-   "of",
-   "kadikoy"
+   "mandeville",
+   "kingston"
+  ],
+  "facts": [
+   "Winston · born 1928, Mandeville",
+   "Gloria · born 1931, Kingston",
+   "W|May 1938 · Labour rebellion in Jamaica",
+   "W|22 Jun 1948 · Windrush at Tilbury"
+  ],
+  "say": [
+   "In 1928 Joseph and Clarice's son Winston was born in Mandeville. Three years later, in Kingston, Gloria was born.",
+   "In May 1938 a strike on the Frome sugar estate turned into a rebellion that spread to Kingston. Winston was ten.",
+   "Ten years later, in June 1948, the Empire Windrush docked at Tilbury, near London, with more than a thousand passengers on board."
+  ]
+ },
+ {
+  "id": "crossing",
+  "part": "Father's side · Jamaica",
+  "b": "jamaica",
+  "years": "1955",
+  "title": "A ship to Southampton",
+  "cam": [
+   -84.0,
+   4.0,
+   8.0,
+   63.0
+  ],
+  "cardKick": "Part II",
+  "card": "The crossing",
+  "cardSub": "1955 – 1962",
+  "places": [
+   "brixton"
+  ],
+  "focus": [
+   "mandeville",
+   "brixton"
   ],
   "routes": [
    [
-    "izm-ist",
-    0.1,
-    0.5
+    "kin-sou",
+    0.08,
+    0.78
    ],
    [
-    "of-ist",
-    0.3,
-    0.75
+    "sou-lon",
+    0.78,
+    0.95
    ]
   ],
   "facts": [
-   "Murat · d. 1960, İzmir",
-   "Ayşe · d. 1964, Of",
-   "Evlilik · 1988, İstanbul",
-   "Deniz · d. 1992, Kadıköy"
+   "#Kingston → Southampton",
+   "Winston · aged 27",
+   "One suitcase, one Bible"
   ],
   "say": [
-   "1960'ta İzmir'de baban Murat, 1964'te Of'ta annen Ayşe doğdu.",
-   "İki çizgi İstanbul'da buluştu ve 1988'de evlendiler.",
-   "1992 baharında, Kadıköy'de, sen doğdun."
+   "In 1955 Winston left Jamaica. The family says he sailed to Southampton with one suitcase and his Bible.",
+   "We don't know the name of his ship. The Windrush was only one of many ships that made this crossing in those years.",
+   "From Southampton, a train took him to London."
   ]
  },
  {
-  "id": "hepsi",
-  "part": "Bütün aile",
-  "b": "all",
-  "years": "1895 – bugün",
-  "title": "Bir harita, bir aile",
+  "id": "brixton",
+  "part": "London",
+  "b": "london",
+  "years": "1957 – 1962",
+  "title": "Brixton",
   "cam": [
-   21.5,
-   37.6,
-   41.2,
-   42.2
+   -0.55,
+   51.3,
+   0.3,
+   51.62
+  ],
+  "focus": [
+   "brixton"
+  ],
+  "facts": [
+   "Gloria arrives · 1957",
+   "Marriage · 1957, Lambeth",
+   "Michael · born 1960, Brixton",
+   "W|6 Mar 1957 · Ghana independent",
+   "W|6 Aug 1962 · Jamaica independent"
+  ],
+  "say": [
+   "Brixton was where many Caribbean arrivals settled: in 1948 the labour exchange nearest the Windrush passengers' shelter was on Coldharbour Lane.",
+   "The family says Gloria followed in 1957, and they married that year. In the same spring, Ghana became independent.",
+   "Your father Michael was born in Brixton in 1960. Two years later Jamaica became independent too."
+  ]
+ },
+ {
+  "id": "abena",
+  "part": "Mother's side · Ghana",
+  "b": "ghana",
+  "years": "1958 – 1986",
+  "title": "A journey north",
+  "cam": [
+   -15.0,
+   -8.0,
+   9.0,
+   55.0
+  ],
+  "cardKick": "Part III",
+  "card": "Two lines meet",
+  "cardSub": "1958 – 1990",
+  "focus": [
+   "kumasi",
+   "brixton"
+  ],
+  "routes": [
+   [
+    "kum-lon",
+    0.35,
+    0.8
+   ]
+  ],
+  "facts": [
+   "Abena · born 1958, Kumasi",
+   "W|24 Feb 1966 · Coup in Ghana",
+   "To London · 1976",
+   "Marriage · 1986, Lambeth"
+  ],
+  "say": [
+   "In 1958, one year after independence, your mother Abena was born in Kumasi. Her name tells us she was a Tuesday girl.",
+   "She grew up in years of change: in 1966 a military coup overthrew Ghana's first government.",
+   "The family says that in 1976 Abena came to London to train as a nurse.",
+   "Ten years later, in 1986, Michael and Abena married in Lambeth."
+  ]
+ },
+ {
+  "id": "today",
+  "part": "London",
+  "b": "london",
+  "years": "1990",
+  "title": "You",
+  "cam": [
+   -0.5,
+   51.32,
+   0.35,
+   51.62
+  ],
+  "places": [
+   "lewisham"
+  ],
+  "focus": [
+   "lewisham",
+   "brixton"
+  ],
+  "facts": [
+   "Jordan · born 1990, Lewisham",
+   "W|2014 · Black Cultural Archives open in Brixton"
+  ],
+  "say": [
+   "In the spring of 1990, you were born in Lewisham, a few miles east of Brixton.",
+   "In 2014 the Black Cultural Archives opened on Windrush Square in Brixton, a home for the history of families like yours."
+  ]
+ },
+ {
+  "id": "all",
+  "part": "The whole family",
+  "b": "all",
+  "years": "1898 – today",
+  "title": "One map, one family",
+  "cam": [
+   -92.0,
+   -26.0,
+   20.0,
+   74.0
   ],
   "all": true,
   "focus": [
-   "selanik",
-   "izmir",
-   "of",
-   "kadikoy"
+   "mandeville",
+   "kingston",
+   "kumasi",
+   "brixton",
+   "lewisham"
   ],
   "origins": [
    [
-    "Of",
+    "Jamaica",
     50,
-    "of"
+    "jamaica"
    ],
    [
-    "Selanik",
-    25,
-    "selanik"
-   ],
-   [
-    "İzmir",
-    25,
-    "#5f8fc4"
+    "Ghana",
+    50,
+    "ghana"
    ]
   ],
   "say": [
-   "Bir yanın Selanik'in limanında, bir yanın Of'un yamaçlarında başlıyor.",
-   "Senin hikâyen, iki denizin ve yüz yılın buluştuğu yerde."
+   "One side of you begins in the hills of Jamaica, the other in the old capital of Asante.",
+   "Your story is where an ocean and a century meet."
   ]
  },
  {
-  "id": "son",
+  "id": "end",
   "credits": true,
   "dur": 8,
   "say": []
